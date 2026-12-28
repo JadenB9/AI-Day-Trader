@@ -3,39 +3,39 @@
 # bump from landing silently. Needs Python 3.11+.
 
 # Alpaca trading and market data
-alpaca-py>=0.44,<1
+alpaca-py>=0.45.0,<1
 
 # Numerics for the indicator library
-numpy>=2.0,<3
-pandas>=2.2,<4
+numpy>=2.5.5,<3
+pandas>=3.1.2,<4
 
 # Claude review and hourly research
-anthropic>=1.15,<2
+anthropic>=2.23.0,<3
 
 # Async storage
-sqlalchemy[asyncio]>=2.0,<3
-aiosqlite>=0.22,<1
+sqlalchemy[asyncio]>=2.1.10,<3
+aiosqlite>=0.22.1,<1
 
 # Configuration
-pydantic>=2.14,<3
-pydantic-settings>=2.16,<3
-python-dotenv>=1.2,<2
+pydantic>=2.14.4,<3
+pydantic-settings>=2.16.4,<3
+python-dotenv>=1.2.4,<2
 
 # Logging, time zones, HTTP
 structlog>=26.1,<27
-pytz>=2026.5
-aiohttp>=3.14,<4
-httpx>=0.28,<1
+pytz>=2026.6
+aiohttp>=3.14.5,<4
+httpx>=0.29.0,<1
 
 # Dashboard API (api/)
-fastapi>=0.143,<1
-uvicorn[standard]>=0.54,<1
-websockets>=17,<18
-python-multipart>=0.0.32,<1
+fastapi>=0.168.3,<1
+uvicorn[standard]>=0.58.0,<1
+websockets>=17.4,<18
+python-multipart>=0.0.37,<1
 
 # Tests and lint
-pytest>=9.1,<10
-pytest-asyncio>=1.4,<2
-black>=26.10,<27
-isort>=9.0,<10
-flake8>=7.4,<8
+pytest>=9.2.0,<10
+pytest-asyncio>=1.5.0,<2
+black>=26.12.0,<27
+isort>=9.0.2,<10
+flake8>=7.5.0,<8
