@@ -19,6 +19,9 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+      # 0.5 needs ESLint 9.
+      - dependency-name: "eslint-plugin-react-refresh"
+        update-types: ["version-update:semver-minor"]
   - package-ecosystem: pip
     directory: /
     schedule:
